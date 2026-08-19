@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('https://i.pinimg.com/1200x/18/ef/e4/18efe48c3fe269724e7e43bb38c40df1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #4a154b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(255, 235, 240, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 500px;
+    border: 2px solid #ffb6c1;
+    margin: 20px 0;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #d147a3;
+    font-size: 29px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ffb6c1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: inherit;
+    background-color: #fff;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #d147a3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #b03688;
+}
+
+.btn-cancelar {
+    background-color: #6c757d;
+}
+
+.btn-cancelar:hover {
+    background-color: #5a6268;
+}
+
+.btn-mostrar-mais {
+    background-color: #8e44ad;
+    margin-top: 15px;
+}
+
+.btn-mostrar-mais:hover {
+    background-color: #732d91;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #fff;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #d147a3;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.idol-info {
+    flex-grow: 1;
+}
+
+.idol-acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-editar, .btn-excluir {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 13px;
+    margin-top: 0;
+    border-radius: 5px;
+}
+
+.btn-editar {
+    background-color: #ff52c8;
+    color: #333;
+}
+
+.btn-editar:hover {
+    background-color: #ff52c8;
+}
+
+.btn-excluir {
+    background-color: #d000ff;
+    color: white;
+}
+
+.btn-excluir:hover {
+    background-color: #d000ff;
+}
+
+.msg {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.success { color: #28a745; }
+.error { color: #dc3545; }

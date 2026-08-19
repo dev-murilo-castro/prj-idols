@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-Pop Idol Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Cadastro de Idols de K-Pop ✨</h1>
+        
+        <form id="idolForm">
+            <input type="hidden" id="idolId">
+
+            <div class="form-group">
+                <label for="nomePalco">Nome de Palco</label>
+                <input type="text" id="nomePalco" required placeholder="Ex: Jungkook, Lisa">
+            </div>
+
+            <div class="form-group">
+                <label for="agencia">Agência</label>
+                <select id="agencia" required>
+                    <option value="" disabled selected>Selecione a agência</option>
+                    <option value="HYBE">HYBE</option>
+                    <option value="SM">SM</option>
+                    <option value="JYP">JYP</option>
+                    <option value="YG">YG</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="posicao">Posição Principal</label>
+                <select id="posicao" required>
+                    <option value="" disabled selected>Selecione a posição</option>
+                    <option value="VOCALISTA">Vocalista</option>
+                    <option value="RAPPER">Rapper</option>
+                    <option value="DANCARINO">Dançarino</option>
+                    <option value="VISUAL">Visual</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" required placeholder="Idade atual">
+            </div>
+
+            <button type="submit" id="btnSalvar">Cadastrar Idol</button>
+            <button type="button" id="btnCancelar" class="btn-cancelar" style="display: none;">Cancelar Edição</button>
+            <p id="mensagem" class="msg"></p>
+        </form>
+
+        <h2>Lista de Idols</h2>
+        <ul id="listaIdols"></ul>
+        
+        <button id="btnMostrarMais" class="btn-mostrar-mais" style="display: none;">Mostrar mais</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
